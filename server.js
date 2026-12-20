@@ -21,6 +21,37 @@ const DRY = process.env.DRY === '1';
 const dryLog = [];
 
 // ---------- Telegram API ----------
+/* ---- NOVA-style coloured buttons (shared snippet, same in every Hamo bot) ----
+   Bot API `style` on an inline button: "success" = green, "danger" = red, "primary" = blue.
+   Telegram clients released after 9 Feb 2026 render it; older clients ignore it and show plain buttons.
+   Red is kept for real danger only (delete / clear / cancel / blocked or broken); every other row alternates blue and green.
+   Adds style only. Every button, row, callback and flow stays exactly as it was. */
+var BTN_DANGER_RE = /delete|remove|clear|reset|cancel|stop|block|ban|wipe|danger|broken|unsupported|disabled|\u062d\u0630\u0641|\u0627\u0645\u0633\u062d|\u0645\u0633\u062d|\u0625\u0644\u063a\u0627\u0621|\u0627\u0644\u063a\u0627\u0621|\u0623\u0648\u0642\u0641|\u0625\u064a\u0642\u0627\u0641|\u0627\u064a\u0642\u0627\u0641|\u0628\u0644\u0651\u063a|\u0628\u0644\u0627\u063a|\u062e\u0637\u0631|\u0645\u0634 \u0645\u062f\u0639\u0648\u0645|\u063a\u064a\u0631 \u0645\u062f\u0639\u0648\u0645|\u0645\u062a\u0639\u0637\u0644|\u0645\u0634 \u0634\u063a\u0627\u0644|\u0645\u0634\u0643\u0644\u0629|\u062a\u0639\u0630\u0651\u0631/i;
+var BTN_SAFE_CYCLE = ["primary", "success"];
+function paintBtnDanger(btn) {
+  var hay = String(btn.text || "") + " " + String(btn.callback_data || "") + " " + String(btn.url || "");
+  return BTN_DANGER_RE.test(hay);
+}
+function paintMarkup(markup) {
+  if (!markup || !Array.isArray(markup.inline_keyboard)) return markup;
+  var rows = [];
+  for (var r = 0; r < markup.inline_keyboard.length; r++) {
+    var row = markup.inline_keyboard[r];
+    var list = Array.isArray(row) ? row : [row];
+    var out = [];
+    for (var i = 0; i < list.length; i++) {
+      var btn = list[i];
+      if (!btn || typeof btn !== "object" || btn.style !== undefined) { out.push(btn); continue; }
+      out.push(Object.assign({}, btn, { style: paintBtnDanger(btn) ? "danger" : BTN_SAFE_CYCLE[r % BTN_SAFE_CYCLE.length] }));
+    }
+    rows.push(out);
+  }
+  return Object.assign({}, markup, { inline_keyboard: rows });
+}
+function paintPayload(payload) {
+  if (payload && payload.reply_markup) payload.reply_markup = paintMarkup(payload.reply_markup);
+  return payload;
+}
 async function tg(method, payload) {
   if (DRY) {
     dryLog.push({ method, payload });
@@ -31,7 +62,7 @@ async function tg(method, payload) {
   const r = await fetch(`https://api.telegram.org/bot${TOKEN}/${method}`, {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
-    body: JSON.stringify(payload || {})
+    body: JSON.stringify(paintPayload(payload || {}))
   });
   const j = await r.json().catch(() => ({}));
   if (!j.ok) throw new Error(`${method}: ${j.description || r.status}`);
