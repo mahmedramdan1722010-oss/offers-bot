@@ -1,130 +1,529 @@
 {
-  "updated_at": "2026-12-20",
-  "updated_label": "20 ديسمبر 2026",
-  "note": "الأسعار من صفحات الشركات الرسمية، اتقرأت يوم 20 ديسمبر 2026. البوت بيعرض السعر اللي كان مكتوب على الموقع يوم القراءة، والشركة ممكن تغيّره في أي وقت. التفاصيل النهائية والشراء دايماً من صفحة الشركة نفسها.",
-  "carriers": [
-    {
-      "id": "orange",
-      "name": "اورنج",
-      "emoji": "🟠",
-      "site": "https://www.orange.eg/ar/",
-      "categories": {
-        "internet": {
-          "label": "إنترنت",
-          "bundles": [
-            {"id": "go-play-daily", "name": "GO Play اليومية", "price": 1, "validity": "24 ساعة", "desc": "100 ميجا لألعاب الموبايل", "code": "#222*31#", "url": "https://www.orange.eg/ar/internet/go-extra"},
-            {"id": "go-play-weekly", "name": "GO Play الأسبوعية", "price": 3, "validity": "7 أيام", "desc": "250 ميجا + 75 ميجا ويك إند لألعاب الموبايل", "code": "#222*32#", "url": "https://www.orange.eg/ar/internet/go-extra"},
-            {"id": "go-play-monthly", "name": "GO Play الشهرية", "price": 10, "validity": "30 يوم", "desc": "1000 ميجا + 300 ميجا ويك إند لألعاب الموبايل", "code": "#222*33#", "url": "https://www.orange.eg/ar/internet/go-extra"}
-          ]
-        },
-        "minutes": {"label": "مكالمات", "bundles": []},
-        "social": {
-          "label": "سوشيال",
-          "bundles": [
-            {"id": "go-social", "name": "GO سوشيال", "price": 1, "validity": "24 ساعة", "desc": "100 ميجا على فيسبوك وواتساب وانستجرام وتويتر وسناب شات", "code": "#222*11#", "url": "https://www.orange.eg/ar/internet/go-extra"}
-          ]
-        }
+ "updated_at": "2026-12-20",
+ "updated_label": "20 ديسمبر 2026",
+ "note": "الأسعار من صفحات الشركات الرسمية، اتقرأت يوم 20 ديسمبر 2026. البوت بيعرض السعر اللي كان مكتوب على الموقع يوم القراءة، والشركة ممكن تغيّره في أي وقت. التفاصيل النهائية والشراء دايماً من صفحة الشركة نفسها.",
+ "carriers": [
+  {
+   "id": "orange",
+   "name": "اورنج",
+   "emoji": "🟠",
+   "site": "https://www.orange.eg/ar/",
+   "categories": {
+    "internet": {
+     "label": "إنترنت",
+     "bundles": [
+      {
+       "id": "go-play-daily",
+       "name": "GO Play اليومية",
+       "price": 1,
+       "validity": "24 ساعة",
+       "desc": "100 ميجا لألعاب الموبايل",
+       "code": "#222*31#",
+       "url": "https://www.orange.eg/ar/internet/go-extra"
+      },
+      {
+       "id": "go-play-weekly",
+       "name": "GO Play الأسبوعية",
+       "price": 3,
+       "validity": "7 أيام",
+       "desc": "250 ميجا + 75 ميجا ويك إند لألعاب الموبايل",
+       "code": "#222*32#",
+       "url": "https://www.orange.eg/ar/internet/go-extra"
+      },
+      {
+       "id": "go-play-monthly",
+       "name": "GO Play الشهرية",
+       "price": 10,
+       "validity": "30 يوم",
+       "desc": "1000 ميجا + 300 ميجا ويك إند لألعاب الموبايل",
+       "code": "#222*33#",
+       "url": "https://www.orange.eg/ar/internet/go-extra"
       }
+     ]
     },
-    {
-      "id": "etisalat",
-      "name": "اتصالات (e&)",
-      "emoji": "🟢",
-      "site": "https://www.etisalat.eg/",
-      "categories": {
-        "internet": {
-          "label": "إنترنت",
-          "bundles": [
-            {"id": "connectx-5", "name": "كونكت 5 X", "price": 5, "validity": "28 يوم", "desc": "نظام إنترنت شهري + خدمة ترحيل", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"},
-            {"id": "connectx-10", "name": "كونكت 10 X", "price": 10, "validity": "28 يوم", "desc": "نظام إنترنت شهري + خدمة ترحيل", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"},
-            {"id": "connectx-20", "name": "كونكت 20 X", "price": 20, "validity": "28 يوم", "desc": "نظام إنترنت شهري + خدمة ترحيل", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"},
-            {"id": "connectx-35", "name": "كونكت 35 X", "price": 35, "validity": "28 يوم", "desc": "نظام إنترنت شهري + خدمة ترحيل", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"},
-            {"id": "connectx-50", "name": "كونكت 50 X", "price": 50, "validity": "28 يوم", "desc": "نظام إنترنت شهري + خدمة ترحيل", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"},
-            {"id": "connectx-75", "name": "كونكت 75 X", "price": 75, "validity": "28 يوم", "desc": "نظام إنترنت شهري + خدمة ترحيل", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"},
-            {"id": "connectx-125", "name": "كونكت 125 X", "price": 125, "validity": "28 يوم", "desc": "نظام إنترنت شهري + خدمة ترحيل", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"},
-            {"id": "connectx-250", "name": "كونكت 250 X", "price": 250, "validity": "28 يوم", "desc": "نظام إنترنت شهري + خدمة ترحيل", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"}
-          ]
-        },
-        "minutes": {
-          "label": "مكالمات",
-          "bundles": [
-            {"id": "hekaya-30", "name": "حكاية 30", "price": 42.9, "validity": "شهري", "desc": "رسوم شهرية شاملة ضريبة الشحن — دقائق ووحدات ميكس", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/hekaya.html"},
-            {"id": "hekaya-45", "name": "حكاية 45", "price": 64.3, "validity": "شهري", "desc": "رسوم شهرية شاملة ضريبة الشحن — دقائق ووحدات ميكس", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/hekaya.html"},
-            {"id": "hekaya-60", "name": "حكاية 60", "price": 85.8, "validity": "شهري", "desc": "رسوم شهرية شاملة ضريبة الشحن — دقائق ووحدات ميكس", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/hekaya.html"}
-          ]
-        },
-        "social": {
-          "label": "سوشيال",
-          "bundles": [
-            {"id": "superconnect-125", "name": "سوبر كونكت 125", "price": 2.5, "validity": "يوم", "desc": "125 ميجا سوشيال (واتساب، فيسبوك، انستجرام...)", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/super_connect.html"},
-            {"id": "superconnect-180", "name": "سوبر كونكت 180", "price": 3.5, "validity": "يوم", "desc": "180 ميجا سوشيال", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/super_connect.html"},
-            {"id": "superconnect-240", "name": "سوبر كونكت 240", "price": 4.9, "validity": "3 أيام", "desc": "240 ميجا سوشيال", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/super_connect.html"},
-            {"id": "superconnect-300", "name": "سوبر كونكت 300", "price": 6.3, "validity": "4 أيام", "desc": "300 ميجا سوشيال", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/super_connect.html"},
-            {"id": "superconnect-340", "name": "سوبر كونكت 340", "price": 7, "validity": "7 أيام", "desc": "340 ميجا سوشيال", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/super_connect.html"},
-            {"id": "superconnect-360", "name": "سوبر كونكت 360", "price": 9.45, "validity": "7 أيام", "desc": "360 ميجا سوشيال", "code": null, "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/super_connect.html"}
-          ]
-        }
+    "minutes": {
+     "label": "مكالمات",
+     "bundles": [
+      {
+       "id": "premier-520",
+       "name": "Premier 520",
+       "price": 520,
+       "validity": "شهري",
+       "desc": "نظام شهري شامل: 15 جيجا موبايل إنترنت + دقائق ورسائل — التفاصيل على صفحة اورنج",
+       "code": null,
+       "url": "https://shop.orange.eg/ar/tariff-plans/orange-premier"
+      },
+      {
+       "id": "premier-690",
+       "name": "Premier 690",
+       "price": 690,
+       "validity": "شهري",
+       "desc": "نظام شهري شامل: 20 جيجا موبايل إنترنت + دقائق ورسائل — التفاصيل على صفحة اورنج",
+       "code": null,
+       "url": "https://shop.orange.eg/ar/tariff-plans/orange-premier"
+      },
+      {
+       "id": "premier-860",
+       "name": "Premier 860",
+       "price": 860,
+       "validity": "شهري",
+       "desc": "نظام شهري شامل: 25 جيجا موبايل إنترنت + دقائق ورسائل — التفاصيل على صفحة اورنج",
+       "code": null,
+       "url": "https://shop.orange.eg/ar/tariff-plans/orange-premier"
+      },
+      {
+       "id": "premier-1200",
+       "name": "Premier 1200",
+       "price": 1200,
+       "validity": "شهري",
+       "desc": "نظام شهري شامل: 40 جيجا موبايل إنترنت + دقائق ورسائل — التفاصيل على صفحة اورنج",
+       "code": null,
+       "url": "https://shop.orange.eg/ar/tariff-plans/orange-premier"
+      },
+      {
+       "id": "premier-1725",
+       "name": "Premier 1725",
+       "price": 1725,
+       "validity": "شهري",
+       "desc": "نظام شهري شامل: 70 جيجا موبايل إنترنت + دقائق ورسائل — التفاصيل على صفحة اورنج",
+       "code": null,
+       "url": "https://shop.orange.eg/ar/tariff-plans/orange-premier"
       }
+     ]
     },
-    {
-      "id": "vodafone",
-      "name": "فودافون",
-      "emoji": "🔴",
-      "site": "https://web.vodafone.com.eg/ar/",
-      "categories": {
-        "internet": {
-          "label": "إنترنت",
-          "bundles": [
-            {"id": "plus-1400", "name": "فودافون بلس 1400", "price": 37, "validity": "28 يوم", "desc": "1400 ميجا نت", "code": null, "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"},
-            {"id": "plus-3000", "name": "فودافون بلس 3000", "price": 69, "validity": "28 يوم", "desc": "3000 ميجا نت", "code": null, "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"},
-            {"id": "plus-4750", "name": "فودافون بلس 4750", "price": 98, "validity": "28 يوم", "desc": "4750 ميجا نت", "code": null, "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"},
-            {"id": "plus-6000", "name": "فودافون بلس 6000", "price": 120, "validity": "28 يوم", "desc": "6000 ميجا نت", "code": null, "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"},
-            {"id": "plus-10000", "name": "فودافون بلس 10000", "price": 180, "validity": "28 يوم", "desc": "10000 ميجا نت", "code": null, "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"},
-            {"id": "plus-18000", "name": "فودافون بلس 18000", "price": 300, "validity": "28 يوم", "desc": "18000 ميجا نت", "code": null, "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"},
-            {"id": "plus-29000", "name": "فودافون بلس 29000", "price": 450, "validity": "28 يوم", "desc": "29000 ميجا نت", "code": null, "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"},
-            {"id": "plus-45000", "name": "فودافون بلس 45000", "price": 600, "validity": "28 يوم", "desc": "45000 ميجا نت", "code": null, "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"}
-          ]
-        },
-        "minutes": {"label": "مكالمات", "bundles": []},
-        "social": {"label": "سوشيال", "bundles": []}
+    "social": {
+     "label": "سوشيال",
+     "bundles": [
+      {
+       "id": "go-social",
+       "name": "GO سوشيال",
+       "price": 1,
+       "validity": "24 ساعة",
+       "desc": "100 ميجا على فيسبوك وواتساب وانستجرام وتويتر وسناب شات",
+       "code": "#222*11#",
+       "url": "https://www.orange.eg/ar/internet/go-extra"
       }
-    },
-    {
-      "id": "we",
-      "name": "WE",
-      "emoji": "🟣",
-      "site": "https://www.te.eg/",
-      "categories": {
-        "internet": {
-          "label": "إنترنت",
-          "bundles": [
-            {"id": "nitro-15", "name": "Nitro Prime 15", "price": 15, "validity": "28 يوم", "desc": "781 ميجا — السعر غير شامل الضريبة", "code": "*999*15#", "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/prime"},
-            {"id": "nitro-29", "name": "Nitro Prime 29", "price": 29, "validity": "28 يوم", "desc": "1718 ميجا — السعر غير شامل الضريبة", "code": "*999*29#", "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/prime"},
-            {"id": "nitro-58", "name": "Nitro Prime 58", "price": 58, "validity": "28 يوم", "desc": "4062 ميجا — السعر غير شامل الضريبة", "code": "*999*58#", "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/prime"},
-            {"id": "nitro-105", "name": "Nitro Prime 105", "price": 105, "validity": "28 يوم", "desc": "7812 ميجا — السعر غير شامل الضريبة", "code": "*999*105#", "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/prime"},
-            {"id": "nitro-150", "name": "Nitro Prime 150", "price": 150, "validity": "28 يوم", "desc": "12500 ميجا — السعر غير شامل الضريبة", "code": "*999*150#", "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/prime"},
-            {"id": "nitro-300", "name": "Nitro Prime 300", "price": 300, "validity": "28 يوم", "desc": "29375 ميجا — السعر غير شامل الضريبة", "code": "*999*300#", "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/prime"}
-          ]
-        },
-        "minutes": {
-          "label": "مكالمات",
-          "bundles": [
-            {"id": "mix-250", "name": "Mix 250", "price": 250, "validity": "شهري", "desc": "3500 ميجا + 1500 دقيقة + 250 دقيقة داخل المجموعة", "code": null, "url": "https://www.te.eg/personal/mobile/control-we-mix"},
-            {"id": "mix-355", "name": "Mix 355", "price": 355, "validity": "شهري", "desc": "6000 ميجا + 2000 دقيقة + 500 دقيقة داخل المجموعة", "code": null, "url": "https://www.te.eg/personal/mobile/control-we-mix"},
-            {"id": "gold-300", "name": "WE Gold 300", "price": 300, "validity": "شهري", "desc": "15 جيجا موبايل إنترنت + 1200 دقيقة أو رسالة", "code": null, "url": "https://www.te.eg/personal/mobile/we-gold"},
-            {"id": "gold-600", "name": "WE Gold 600", "price": 600, "validity": "شهري", "desc": "30 جيجا موبايل إنترنت + 3700 دقيقة أو رسالة", "code": null, "url": "https://www.te.eg/personal/mobile/we-gold"},
-            {"id": "gold-890", "name": "WE Gold 890", "price": 890, "validity": "شهري", "desc": "60 جيجا موبايل إنترنت + 6000 دقيقة أو رسالة", "code": null, "url": "https://www.te.eg/personal/mobile/we-gold"},
-            {"id": "gold-1200", "name": "WE Gold 1200", "price": 1200, "validity": "شهري", "desc": "90 جيجا موبايل إنترنت + 8000 دقيقة أو رسالة", "code": null, "url": "https://www.te.eg/personal/mobile/we-gold"}
-          ]
-        },
-        "social": {
-          "label": "سوشيال",
-          "bundles": [
-            {"id": "nitro-x-social", "name": "Nitro X Social", "price": 29, "validity": "28 يوم", "desc": "سوشيال بلا حدود — السعر غير شامل الضريبة", "code": null, "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/nitro-x"},
-            {"id": "nitro-x-video", "name": "Nitro X Video Plus", "price": 75, "validity": "28 يوم", "desc": "سوشيال بلا حدود + يوتيوب — السعر غير شامل الضريبة", "code": null, "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/nitro-x"}
-          ]
-        }
-      }
+     ]
     }
-  ]
+   }
+  },
+  {
+   "id": "etisalat",
+   "name": "اتصالات (e&)",
+   "emoji": "🟢",
+   "site": "https://www.etisalat.eg/",
+   "categories": {
+    "internet": {
+     "label": "إنترنت",
+     "bundles": [
+      {
+       "id": "connectx-5",
+       "name": "كونكت 5 X",
+       "price": 5,
+       "validity": "28 يوم",
+       "desc": "نظام إنترنت شهري + خدمة ترحيل",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"
+      },
+      {
+       "id": "connectx-10",
+       "name": "كونكت 10 X",
+       "price": 10,
+       "validity": "28 يوم",
+       "desc": "نظام إنترنت شهري + خدمة ترحيل",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"
+      },
+      {
+       "id": "connectx-20",
+       "name": "كونكت 20 X",
+       "price": 20,
+       "validity": "28 يوم",
+       "desc": "نظام إنترنت شهري + خدمة ترحيل",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"
+      },
+      {
+       "id": "connectx-35",
+       "name": "كونكت 35 X",
+       "price": 35,
+       "validity": "28 يوم",
+       "desc": "نظام إنترنت شهري + خدمة ترحيل",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"
+      },
+      {
+       "id": "connectx-50",
+       "name": "كونكت 50 X",
+       "price": 50,
+       "validity": "28 يوم",
+       "desc": "نظام إنترنت شهري + خدمة ترحيل",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"
+      },
+      {
+       "id": "connectx-75",
+       "name": "كونكت 75 X",
+       "price": 75,
+       "validity": "28 يوم",
+       "desc": "نظام إنترنت شهري + خدمة ترحيل",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"
+      },
+      {
+       "id": "connectx-125",
+       "name": "كونكت 125 X",
+       "price": 125,
+       "validity": "28 يوم",
+       "desc": "نظام إنترنت شهري + خدمة ترحيل",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"
+      },
+      {
+       "id": "connectx-250",
+       "name": "كونكت 250 X",
+       "price": 250,
+       "validity": "28 يوم",
+       "desc": "نظام إنترنت شهري + خدمة ترحيل",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/connectX.html"
+      }
+     ]
+    },
+    "minutes": {
+     "label": "مكالمات",
+     "bundles": [
+      {
+       "id": "hekaya-30",
+       "name": "حكاية 30",
+       "price": 42.9,
+       "validity": "شهري",
+       "desc": "رسوم شهرية شاملة ضريبة الشحن — دقائق ووحدات ميكس",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/hekaya.html"
+      },
+      {
+       "id": "hekaya-45",
+       "name": "حكاية 45",
+       "price": 64.3,
+       "validity": "شهري",
+       "desc": "رسوم شهرية شاملة ضريبة الشحن — دقائق ووحدات ميكس",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/hekaya.html"
+      },
+      {
+       "id": "hekaya-60",
+       "name": "حكاية 60",
+       "price": 85.8,
+       "validity": "شهري",
+       "desc": "رسوم شهرية شاملة ضريبة الشحن — دقائق ووحدات ميكس",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/hekaya.html"
+      }
+     ]
+    },
+    "social": {
+     "label": "سوشيال",
+     "bundles": [
+      {
+       "id": "superconnect-125",
+       "name": "سوبر كونكت 125",
+       "price": 2.5,
+       "validity": "يوم",
+       "desc": "125 ميجا سوشيال (واتساب، فيسبوك، انستجرام...)",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/super_connect.html"
+      },
+      {
+       "id": "superconnect-180",
+       "name": "سوبر كونكت 180",
+       "price": 3.5,
+       "validity": "يوم",
+       "desc": "180 ميجا سوشيال",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/super_connect.html"
+      },
+      {
+       "id": "superconnect-240",
+       "name": "سوبر كونكت 240",
+       "price": 4.9,
+       "validity": "3 أيام",
+       "desc": "240 ميجا سوشيال",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/super_connect.html"
+      },
+      {
+       "id": "superconnect-300",
+       "name": "سوبر كونكت 300",
+       "price": 6.3,
+       "validity": "4 أيام",
+       "desc": "300 ميجا سوشيال",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/super_connect.html"
+      },
+      {
+       "id": "superconnect-340",
+       "name": "سوبر كونكت 340",
+       "price": 7,
+       "validity": "7 أيام",
+       "desc": "340 ميجا سوشيال",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/super_connect.html"
+      },
+      {
+       "id": "superconnect-360",
+       "name": "سوبر كونكت 360",
+       "price": 9.45,
+       "validity": "7 أيام",
+       "desc": "360 ميجا سوشيال",
+       "code": null,
+       "url": "https://www.etisalat.eg/StaticFiles/portal/etisalat/pages/plans/super_connect.html"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "vodafone",
+   "name": "فودافون",
+   "emoji": "🔴",
+   "site": "https://web.vodafone.com.eg/ar/",
+   "categories": {
+    "internet": {
+     "label": "إنترنت",
+     "bundles": [
+      {
+       "id": "plus-1400",
+       "name": "فودافون بلس 1400",
+       "price": 37,
+       "validity": "28 يوم",
+       "desc": "1400 ميجا نت",
+       "code": null,
+       "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"
+      },
+      {
+       "id": "plus-3000",
+       "name": "فودافون بلس 3000",
+       "price": 69,
+       "validity": "28 يوم",
+       "desc": "3000 ميجا نت",
+       "code": null,
+       "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"
+      },
+      {
+       "id": "plus-4750",
+       "name": "فودافون بلس 4750",
+       "price": 98,
+       "validity": "28 يوم",
+       "desc": "4750 ميجا نت",
+       "code": null,
+       "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"
+      },
+      {
+       "id": "plus-6000",
+       "name": "فودافون بلس 6000",
+       "price": 120,
+       "validity": "28 يوم",
+       "desc": "6000 ميجا نت",
+       "code": null,
+       "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"
+      },
+      {
+       "id": "plus-10000",
+       "name": "فودافون بلس 10000",
+       "price": 180,
+       "validity": "28 يوم",
+       "desc": "10000 ميجا نت",
+       "code": null,
+       "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"
+      },
+      {
+       "id": "plus-18000",
+       "name": "فودافون بلس 18000",
+       "price": 300,
+       "validity": "28 يوم",
+       "desc": "18000 ميجا نت",
+       "code": null,
+       "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"
+      },
+      {
+       "id": "plus-29000",
+       "name": "فودافون بلس 29000",
+       "price": 450,
+       "validity": "28 يوم",
+       "desc": "29000 ميجا نت",
+       "code": null,
+       "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"
+      },
+      {
+       "id": "plus-45000",
+       "name": "فودافون بلس 45000",
+       "price": 600,
+       "validity": "28 يوم",
+       "desc": "45000 ميجا نت",
+       "code": null,
+       "url": "https://web.vodafone.com.eg/ar/mobile-internet-bundles"
+      }
+     ]
+    },
+    "minutes": {
+     "label": "مكالمات",
+     "bundles": []
+    },
+    "social": {
+     "label": "سوشيال",
+     "bundles": []
+    }
+   }
+  },
+  {
+   "id": "we",
+   "name": "WE",
+   "emoji": "🟣",
+   "site": "https://www.te.eg/",
+   "categories": {
+    "internet": {
+     "label": "إنترنت",
+     "bundles": [
+      {
+       "id": "nitro-15",
+       "name": "Nitro Prime 15",
+       "price": 15,
+       "validity": "28 يوم",
+       "desc": "781 ميجا — السعر غير شامل الضريبة",
+       "code": "*999*15#",
+       "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/prime"
+      },
+      {
+       "id": "nitro-29",
+       "name": "Nitro Prime 29",
+       "price": 29,
+       "validity": "28 يوم",
+       "desc": "1718 ميجا — السعر غير شامل الضريبة",
+       "code": "*999*29#",
+       "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/prime"
+      },
+      {
+       "id": "nitro-58",
+       "name": "Nitro Prime 58",
+       "price": 58,
+       "validity": "28 يوم",
+       "desc": "4062 ميجا — السعر غير شامل الضريبة",
+       "code": "*999*58#",
+       "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/prime"
+      },
+      {
+       "id": "nitro-105",
+       "name": "Nitro Prime 105",
+       "price": 105,
+       "validity": "28 يوم",
+       "desc": "7812 ميجا — السعر غير شامل الضريبة",
+       "code": "*999*105#",
+       "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/prime"
+      },
+      {
+       "id": "nitro-150",
+       "name": "Nitro Prime 150",
+       "price": 150,
+       "validity": "28 يوم",
+       "desc": "12500 ميجا — السعر غير شامل الضريبة",
+       "code": "*999*150#",
+       "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/prime"
+      },
+      {
+       "id": "nitro-300",
+       "name": "Nitro Prime 300",
+       "price": 300,
+       "validity": "28 يوم",
+       "desc": "29375 ميجا — السعر غير شامل الضريبة",
+       "code": "*999*300#",
+       "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/prime"
+      }
+     ]
+    },
+    "minutes": {
+     "label": "مكالمات",
+     "bundles": [
+      {
+       "id": "mix-250",
+       "name": "Mix 250",
+       "price": 250,
+       "validity": "شهري",
+       "desc": "3500 ميجا + 1500 دقيقة + 250 دقيقة داخل المجموعة",
+       "code": null,
+       "url": "https://www.te.eg/personal/mobile/control-we-mix"
+      },
+      {
+       "id": "mix-355",
+       "name": "Mix 355",
+       "price": 355,
+       "validity": "شهري",
+       "desc": "6000 ميجا + 2000 دقيقة + 500 دقيقة داخل المجموعة",
+       "code": null,
+       "url": "https://www.te.eg/personal/mobile/control-we-mix"
+      },
+      {
+       "id": "gold-300",
+       "name": "WE Gold 300",
+       "price": 300,
+       "validity": "شهري",
+       "desc": "15 جيجا موبايل إنترنت + 1200 دقيقة أو رسالة",
+       "code": null,
+       "url": "https://www.te.eg/personal/mobile/we-gold"
+      },
+      {
+       "id": "gold-600",
+       "name": "WE Gold 600",
+       "price": 600,
+       "validity": "شهري",
+       "desc": "30 جيجا موبايل إنترنت + 3700 دقيقة أو رسالة",
+       "code": null,
+       "url": "https://www.te.eg/personal/mobile/we-gold"
+      },
+      {
+       "id": "gold-890",
+       "name": "WE Gold 890",
+       "price": 890,
+       "validity": "شهري",
+       "desc": "60 جيجا موبايل إنترنت + 6000 دقيقة أو رسالة",
+       "code": null,
+       "url": "https://www.te.eg/personal/mobile/we-gold"
+      },
+      {
+       "id": "gold-1200",
+       "name": "WE Gold 1200",
+       "price": 1200,
+       "validity": "شهري",
+       "desc": "90 جيجا موبايل إنترنت + 8000 دقيقة أو رسالة",
+       "code": null,
+       "url": "https://www.te.eg/personal/mobile/we-gold"
+      }
+     ]
+    },
+    "social": {
+     "label": "سوشيال",
+     "bundles": [
+      {
+       "id": "nitro-x-social",
+       "name": "Nitro X Social",
+       "price": 29,
+       "validity": "28 يوم",
+       "desc": "سوشيال بلا حدود — السعر غير شامل الضريبة",
+       "code": null,
+       "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/nitro-x"
+      },
+      {
+       "id": "nitro-x-video",
+       "name": "Nitro X Video Plus",
+       "price": 75,
+       "validity": "28 يوم",
+       "desc": "سوشيال بلا حدود + يوتيوب — السعر غير شامل الضريبة",
+       "code": null,
+       "url": "https://www.te.eg/personal/mobile/nitro-mobile-internet/nitro-x"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
