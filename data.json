@@ -368,7 +368,44 @@
     },
     "minutes": {
      "label": "مكالمات",
-     "bundles": []
+     "bundles": [
+      {
+       "id": "red-essentialplus",
+       "name": "RED ESSENTIAL+",
+       "price": 369,
+       "validity": "شهري",
+       "desc": "نظام شهري شامل دقائق وموبايل إنترنت — السعر شهري وشامل الضريبة",
+       "code": null,
+       "url": "https://eshop.vodafone.com.eg/en/lines/red/plans"
+      },
+      {
+       "id": "red-advanceplus",
+       "name": "RED ADVANCE+",
+       "price": 618,
+       "validity": "شهري",
+       "desc": "نظام شهري شامل دقائق وموبايل إنترنت — السعر شهري وشامل الضريبة",
+       "code": null,
+       "url": "https://eshop.vodafone.com.eg/en/lines/red/plans"
+      },
+      {
+       "id": "red-primeplus",
+       "name": "RED PRIME+",
+       "price": 864,
+       "validity": "شهري",
+       "desc": "نظام شهري شامل دقائق وموبايل إنترنت — السعر شهري وشامل الضريبة",
+       "code": null,
+       "url": "https://eshop.vodafone.com.eg/en/lines/red/plans"
+      },
+      {
+       "id": "red-eliteplus",
+       "name": "RED ELITE+",
+       "price": 1244,
+       "validity": "شهري",
+       "desc": "نظام شهري شامل دقائق وموبايل إنترنت — السعر شهري وشامل الضريبة",
+       "code": null,
+       "url": "https://eshop.vodafone.com.eg/en/lines/red/plans"
+      }
+     ]
     },
     "social": {
      "label": "سوشيال",
